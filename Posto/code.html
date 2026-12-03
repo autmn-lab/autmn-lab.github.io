@@ -9,7 +9,10 @@
 <body>
   <header>
     <div class="logo"><img src="files/Posto_icon.png" alt="Posto Logo"></div>
-    <nav>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">About the Tool</a></li>
         <li><a href="code.html" class="active">Code / Download</a></li>
@@ -40,5 +43,6 @@
   <footer>
     <p>&copy; 2025 Posto Tool | Open Source Project</p>
   </footer>
+  <script src="menu.js"></script>
 </body>
 </html>

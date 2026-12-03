@@ -137,3 +137,38 @@ footer {
   background: #e6f0fa;
   border-color: #5ca0d3;
 }
+
+/* Responsive navigation */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.65);
+  border-radius: 4px;
+  padding: 10px;
+  cursor: pointer;
+}
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: white;
+  margin: 4px 0;
+}
+.menu-toggle:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+@media (max-width: 850px) {
+  header { flex-wrap: wrap; gap: 8px; }
+  header .logo { min-width: 0; }
+  header .logo img { max-width: 100%; object-fit: contain; }
+  header.menu-ready .menu-toggle { display: block; }
+  header nav { flex: 0 0 100%; min-width: 0; }
+  header.menu-ready nav { display: none; }
+  header.menu-ready nav.is-open { display: block; }
+  header nav ul { flex-direction: column; gap: 4px; }
+  header nav ul li { margin: 0; }
+  header nav ul li a { display: block; padding: 12px 10px; overflow-wrap: anywhere; }
+  main { padding: 12px; }
+  .section-box { padding: 14px; overflow-wrap: anywhere; }
+  main img, main video { max-width: 100%; height: auto; }
+  main pre { max-width: 100%; overflow-x: auto; }
+  mjx-container[display="true"] { overflow-x: auto; max-width: 100%; }
+}
